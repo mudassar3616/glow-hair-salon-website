@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Hair Salon — Haircut, Colour & Styling in Lahore</title>
+<meta name="description" content="Glow Hair Salon — a sample/practice hair salon website with services, stylists, booking form and FAQs.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#">Glow <span>Hair Salon</span></a>
+    <nav class="main-nav">
+      <a href="#services">Services</a>
+      <a href="#stylists">Stylists</a>
+      <a href="#booking">Book Now</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Sample project — practice website</p>
+    <h1>Great hair starts here.</h1>
+    <p class="hero-text">Haircuts, colour, styling and treatments — done by friendly, skilled stylists in a calm, modern salon.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#booking">Book an Appointment</a>
+      <a class="btn btn-outline" href="#services">View Services</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>2 yrs</strong><span>Sample experience</span></div>
+      <div><strong>4</strong><span>Stylists</span></div>
+      <div><strong>20+</strong><span>Services</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="section-sub">Prices in PKR. Filter by category to find what you need.</p>
+    <div class="filter-bar" role="group" aria-label="Filter services by category">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="haircut">Haircut</button>
+      <button class="filter-btn" data-filter="colour">Colour</button>
+      <button class="filter-btn" data-filter="styling">Styling</button>
+      <button class="filter-btn" data-filter="treatments">Treatments</button>
+    </div>
+    <div class="services-grid" id="servicesGrid"><!-- filled by script.js --></div>
+  </div>
+</section>
+
+<section id="stylists" class="section section-alt">
+  <div class="container">
+    <h2>Meet Our Stylists</h2>
+    <p class="section-sub">Sample team members — fictional names for this practice project.</p>
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="avatar avatar-1">AK</div>
+        <h3>Ayesha Khan</h3>
+        <p class="role">Senior Stylist — Colour Specialist</p>
+        <p>Balayage, highlights and creative colour. 5 years of sample experience.</p>
+      </article>
+      <article class="team-card">
+        <div class="avatar avatar-2">BA</div>
+        <h3>Bilal Ahmed</h3>
+        <p class="role">Master Barber &amp; Stylist</p>
+        <p>Classic and modern men’s cuts, fades and beard grooming.</p>
+      </article>
+      <article class="team-card">
+        <div class="avatar avatar-3">SR</div>
+        <h3>Sana Raza</h3>
+        <p class="role">Styling &amp; Bridal Expert</p>
+        <p>Party looks, updos and bridal styling for every occasion.</p>
+      </article>
+      <article class="team-card">
+        <div class="avatar avatar-4">HM</div>
+        <h3>Hassan Malik</h3>
+        <p class="role">Treatment Specialist</p>
+        <p>Keratin, hair spa and deep-conditioning treatments.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="section">
+  <div class="container narrow">
+    <h2>Book an Appointment</h2>
+    <p class="section-sub">Fill in the form — all fields are required. This is a demo form; no booking is actually sent.</p>
+    <form id="bookingForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ali Raza" autocomplete="name">
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 0300 1234567" autocomplete="tel">
+          <small class="error" id="phoneError"></small>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option value="">Select a service</option>
+            <option value="Men's Haircut — Rs 1,500">Men's Haircut — Rs 1,500</option>
+            <option value="Women's Haircut — Rs 2,500">Women's Haircut — Rs 2,500</option>
+            <option value="Hair Colour (Full) — Rs 8,000">Hair Colour (Full) — Rs 8,000</option>
+            <option value="Balayage / Highlights — Rs 12,000">Balayage / Highlights — Rs 12,000</option>
+            <option value="Party Makeup & Styling — Rs 6,000">Party Makeup &amp; Styling — Rs 6,000</option>
+            <option value="Keratin Treatment — Rs 15,000">Keratin Treatment — Rs 15,000</option>
+            <option value="Hair Spa — Rs 4,000">Hair Spa — Rs 4,000</option>
+          </select>
+          <small class="error" id="serviceError"></small>
+        </div>
+        <div class="form-group">
+          <label for="stylist">Preferred Stylist (optional)</label>
+          <select id="stylist" name="stylist">
+            <option value="No preference">No preference</option>
+            <option value="Ayesha Khan">Ayesha Khan</option>
+            <option value="Bilal Ahmed">Bilal Ahmed</option>
+            <option value="Sana Raza">Sana Raza</option>
+            <option value="Hassan Malik">Hassan Malik</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date">
+          <small class="error" id="dateError"></small>
+        </div>
+        <div class="form-group">
+          <label for="time">Time Slot</label>
+          <select id="time" name="time">
+            <option value="">Select a time</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="6:00 PM">6:00 PM</option>
+            <option value="8:00 PM">8:00 PM</option>
+          </select>
+          <small class="error" id="timeError"></small>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+      <p class="form-success" id="formSuccess" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="faq" class="section section-alt">
+  <div class="container narrow">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" type="button">Do I need an appointment, or can I walk in?</button>
+        <div class="faq-answer"><p>Walk-ins are welcome when a stylist is free, but booking ahead guarantees your preferred time and stylist.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button">How long does a full hair colour take?</button>
+        <div class="faq-answer"><p>A full colour usually takes 2 to 3 hours, depending on hair length and the shade you choose.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button">What payment methods do you accept?</button>
+        <div class="faq-answer"><p>Cash and major debit/credit cards. Prices shown are sample prices for this practice project.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button">Can I cancel or reschedule my booking?</button>
+        <div class="faq-answer"><p>Yes — please let us know at least 3 hours before your slot so we can offer it to someone else.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button">Do you offer bridal packages?</button>
+        <div class="faq-answer"><p>Yes, we offer bridal hair and styling packages. Use the booking form and mention “bridal” in your request, or ask in the salon.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Glow Hair Salon</strong> — Sample data — practice project. This is a fictional salon made for learning and portfolio practice.</p>
+    <p>Opening hours (sample): Mon–Sat, 10:00 AM – 9:00 PM · Sunday closed</p>
+    <p class="footer-note">No real business, phone number or reviews are used on this site.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
